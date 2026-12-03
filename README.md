@@ -8,7 +8,7 @@ Outside work, I'm into climbing, mountain biking, gravel and road cycling, explo
  
 ## [Polku](https://polku.si) · One app for the outdoors
 
-![Polku Map over Tampere: a mountain bike route through Kauppi, a paddle across Näsijärvi with depths and fairways, and a run into town after dark](images/polku.gif)
+[![Polku Map over Tampere: a mountain bike route through Kauppi, a paddle across Näsijärvi with depths and fairways, and a run into town after dark](images/polku.gif)](https://polku.si)
  
 Polku is my independent project to rethink how we explore, plan and experience the outdoors.
  
