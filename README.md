@@ -7,6 +7,8 @@ I've been working at [Nordic Business Forum](https://www.nbforum.com) since 2017
 Outside work, I'm into climbing, mountain biking, gravel and road cycling, exploring the outdoors, maps and technology. I've been contributing to OpenStreetMap since 2010. The emergence of AI coding agents reignited my passion for building my own products, bringing many of these interests together.
  
 ## [Polku](https://polku.si) · One app for the outdoors
+
+![Polku Map over Tampere: a mountain bike route through Kauppi, a paddle across Näsijärvi with depths and fairways, and a run into town after dark](images/polku.gif)
  
 Polku is my independent project to rethink how we explore, plan and experience the outdoors.
  
