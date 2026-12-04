@@ -6,11 +6,11 @@ I've been working at [Nordic Business Forum](https://www.nbforum.com) since 2017
  
 Outside work, I'm into climbing, mountain biking, gravel and road cycling, exploring the outdoors, maps and technology. I've been contributing to OpenStreetMap since 2010. The emergence of AI coding agents reignited my passion for building my own products, bringing many of these interests together.
  
-## [Polku](https://polku.si) · One app for the outdoors
+## [Polku](https://polkumap.com) · One app for the outdoors
 
-[![Polku Map over Tampere: a mountain bike route through Kauppi, a paddle across Näsijärvi with depths and fairways, and a run into town after dark](images/polku.gif)](https://polku.si)
+[![Polku Map over Tampere: a mountain bike route through Kauppi, a paddle across Näsijärvi with depths and fairways, and a run into town after dark](images/polku.gif)](https://polkumap.com)
  
-[Polku](https://polku.si) is my independent project to rethink how we explore, plan and experience the outdoors.
+[Polku](https://polkumap.com) is my independent project to rethink how we explore, plan and experience the outdoors.
  
 I started building it because I was tired of switching between different maps, route planners, weather services and outdoor apps. What began as an idea for a better trail map has grown into something considerably more ambitious.
  
@@ -73,7 +73,7 @@ Imagine cycling to a lake, kayaking through an archipelago, spending the night o
 
 Polku combines open data and open-source technologies, including OpenStreetMap, MapLibre, BRouter and datasets from the National Land Survey of Finland, the Finnish Meteorological Institute, Fintraffic, Digiroad, LIPAS and the Finnish Environment Institute.
  
-**[Explore Polku Map at polku.si](https://polku.si)**
+**[Explore Polku Map at polkumap.com](https://polkumap.com)**
 
  
 ### Why I'm building it
@@ -121,4 +121,4 @@ I want to contribute more to the wider geospatial ecosystem over time, whether t
  
 ---
  
-[LinkedIn](https://fi.linkedin.com/in/tommicontursi/) · [Polku](https://polku.si)
+[LinkedIn](https://fi.linkedin.com/in/tommicontursi/) · [Polku](https://polkumap.com)
