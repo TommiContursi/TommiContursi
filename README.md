@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Tommi
+## 👋 Hi, I'm Tommi Contursi
  
 I made my first computer games in 1999, at the age of twelve, and had my first job as a graphic designer at fifteen. Since then, I've worked in media, graphic design, web development and digital product development, and earned a master's degree in economics and business administration, specialising in information systems at the University of Jyväskylä.
  
@@ -10,14 +10,14 @@ Outside work, I'm into climbing, mountain biking, gravel and road cycling, explo
 
 [![Polku Map over Tampere: a mountain bike route through Kauppi, a paddle across Näsijärvi with depths and fairways, and a run into town after dark](images/polku.gif)](https://polku.si)
  
-Polku is my independent project to rethink how we explore, plan and experience the outdoors.
+[Polku](https://polku.si) is my independent project to rethink how we explore, plan and experience the outdoors.
  
 I started building it because I was tired of switching between different maps, route planners, weather services and outdoor apps. What began as an idea for a better trail map has grown into something considerably more ambitious.
  
 Imagine cycling to a lake, kayaking through an archipelago, spending the night on an island and going for a trail run the next morning. Polku can plan the entire trip, calculate when you'll reach each place, find somewhere to stay, forecast the weather along the way and identify potential hazards before you leave.
 
 <details>
-<summary>Explore Polku in screenshots</summary>
+<summary>📸 Explore Polku Map in screenshots</summary>
 
 **Reine, Lofoten** · Aerial imagery over 3D terrain  
 
