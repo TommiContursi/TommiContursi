@@ -6,11 +6,9 @@ I made my first computer games back in 1999 when I was twelve and got my first j
 
 I studied audiovisual communication, information technology and industrial engineering before eventually finding my way into Information Systems Science at the University of Jyväskylä, where I completed my master's degree in economics and business administration in 2018.
 
-While studying, I worked as a freelance graphic designer and web developer and later as a full-time web developer at Online Solutions. I designed and developed websites, web applications and online stores for various businesses and worked on the company's own ERP software, OnlineBusiness.
+While studying, I worked as a freelance graphic designer and web developer and later as a full-time web developer. I designed and developed websites, web applications and online stores for various businesses and helped develop an ERP system.
 
 I joined Nordic Business Forum in 2017 as a Design and Development Specialist and moved into my current position in 2020. I'm still very much involved in the actual design and development work. I develop new features and automate processes in Salesforce, develop our websites and online stores, integrate the various systems we use and look after information security. During our annual event in Helsinki, you'll also find me producing the live stream.
-
-I particularly enjoy sitting down with someone from sales or customer service to figure out how we could make something they do dozens of times a day a bit easier. Quite often we end up wondering whether they should have to do it at all.
 
 Outside work, I'm into climbing, mountain biking, gravel and road cycling, paddling, trail running, maps and pretty much anything involving technology.
 
