@@ -23,13 +23,13 @@ When I started contributing in 2010, entire neighbourhoods in Espoo were still m
 
 I started developing Polku in October 2026 because I wanted to plan my mountain bike rides, road rides, paddling trips and trail runs on the same map. Over the years I've used several excellent services to do that, often all at once to plan a single trip. I also wanted to be able to plan [something like the trip in the animation][alps]. If I paddle across a lake, cycle up a valley and continue on foot, as far as I'm concerned I'm still on the same trip.
 
-My ambition is to build one of the best outdoor maps and route planners in the world. If I only ever went mountain biking, I wouldn't choose Polku on the strength of its paddling maps. I'd use whichever app found me the best rides. I'd love someone to choose Polku for exactly that reason and someone else to come to the same conclusion about kayaking without ever realising they could plan a bike ride with it.
+I'd like to build one of the best outdoor maps and route planners in the world. As much as I've enjoyed figuring out how to plan a trip like that in Polku, I'd be very happy if someone used it just for mountain biking because they thought it was the best app they'd found for planning their rides. And I think it would be great if someone else felt exactly the same way about planning their paddling trips without necessarily even knowing they could use Polku for mountain biking.
 
-I tend to get most interested in a feature around the time I could call it finished. Getting Polku to suggest three mountain bike rides of roughly the right length was relatively easy. Would I actually want to ride any of them? If all three went around the same lake with minor variations, how many options did I really have? What I wanted was to have a hard time choosing because I wanted to ride all three. I've spent a lot more time on that than I did on getting the first three routes on the map.
+With Polku I've noticed that by the time I have a working version of a feature, I'm usually just getting to the part I find most interesting. For example, it didn't take me very long to get Polku to suggest three mountain bike rides of roughly the distance I'd asked for. What I've spent considerably more time on is figuring out how to pick those three out of hundreds, sometimes thousands, of alternatives based on what I'd like to ride that day. Ideally, I'd have a hard time deciding which one to go for because I'd want to ride all three.
 
 ### How much of your next ride could be new to you?
 
-I've ridden some of the same trails for years. If there's a trail I've never tried just off my usual route, I'll happily take a detour to ride it. How far would I go out of my way, though? In Polku you can import your Strava or Garmin history and decide how much of a detour you're willing to make. The routing algorithm takes your previous rides into account when choosing each road and trail. The history stays on your device.
+One of the things I've wanted to do with my own Strava and Garmin history is find trails close to home that I've somehow managed to miss despite having ridden in the area for years. I'd happily go a little out of my way to try one of them, but how far I'd be willing to go would depend on how much of the ride would be new to me. In Polku you can import your activities and decide how much of a detour you're willing to make. Your previous rides then become part of the routing calculation, and the history itself stays on your device.
 
 To find out how much extra distance it would take to explore unfamiliar trails, I tested **60 routes of 4–12 km around Tampere** with a simulated history of 150 activities. I compared the percentage of each route that was unfamiliar with and without **New to me** and measured the extra distance. For mountain biking, the share of unfamiliar roads and trails went from about a fifth of the ride to more than four fifths.
 
@@ -49,7 +49,7 @@ I also tried 60 different starting points in Europe and the US and asked Polku f
 
 ### Routing on water and forecasting conditions along the way
 
-A paddling route around an island looks simple enough until you start thinking about why you'd choose one side over the other. How exposed is the crossing? Is there a fairway to cross? Can you get through the reeds at the narrow end of the lake? I built a separate A* routing engine for paddling and swimming that works with cells roughly five metres across at Finland's latitude. It weighs wind exposure, rocks, shallow water, rapids and fairway crossings. If you have to carry your kayak between lakes, it can even look for a way around buildings and other obstacles.
+When I'm planning a paddling trip, I might well go the long way around an island if it means I can spend most of the time sheltered from the wind. I wanted Polku to take that into account along with things like rocks, shallow water, rapids and fairway crossings. I ended up building a separate A* routing engine for paddling and swimming that works with cells roughly five metres across at Finland's latitude. If you have to carry your kayak from one lake to another, it can also look for a way around buildings and other obstacles.
 
 | [Paddling to Suomenlinna, Helsinki][water] | [The weather on a trip to Viikinsaari, Tampere][weather] |
 | --- | --- |
@@ -72,13 +72,13 @@ A paddling route around an island looks simple enough until you start thinking a
 
 ### The engineering behind Polku
 
-I've spent more time than I'd care to admit on what happens when I move my finger a few millimetres across my phone screen. If the route follows my finger, I doubt anyone gives it a second thought. Let it fall behind and it's the first thing you notice. I wanted to see how often a new route actually made it onto the screen while I was still dragging it, so I [recorded the same movements and compared the results](https://polkumap.com/en/routing/#speed-h).
+I've spent an unreasonable amount of time optimising what happens when I move my finger a few millimetres across the screen of my phone. As long as the route follows my finger, I doubt anyone gives much thought to how often the phone is recalculating it. What I wanted to measure was how many of those routes actually made it onto the screen while I was still dragging the route, so I [recorded the same movements and compared the results](https://polkumap.com/en/routing/#speed-h).
 
 **Routing on a phone.** Polku runs [BRouter](https://brouter.de/) in the browser using WebAssembly. It prepares the local road and trail network in the background so it can use a faster search while you're dragging a point. On my Samsung Galaxy S26 Ultra, once the network was ready, the delay between moving a point and seeing the updated preview was **9–10 ms in Jyväskylä and 17 ms in Helsinki**. BRouter checks the final route. You can also download the [routing data](https://polkumap.com/en/routing/) and plan offline.
 
 **Rendering the map.** I use [MapLibre GL JS](https://maplibre.org/) and WebGL for the map and 3D terrain. Take the [map that shows how far you can go and still get home in time][reach]. Polku works out the travel times and sends them to the GPU along with the road and trail geometry. As you drag the time slider, changing a single number in a WebGL shader is enough to light up every road and trail within reach.
 
-**168.5 million departures in 1.11 MB.** How much space would it take to keep the bus and tram timetables for the whole of Finland on my phone? The build from 26 December 2026 fits 168.5 million scheduled departures from **67,495 stops** into 1.11 MB, including the stop names. The timetable format reuses stop sequences, travel times between stops and service calendars. An independent check compared the result with 306.6 million departures across the original GTFS feeds and found no discrepancies.
+**168.5 million departures in 1.11 MB.** I wanted to see how little space the bus and tram timetables for the whole of Finland could take up on my phone. The build from 26 December 2026 fits 168.5 million scheduled departures from **67,495 stops** into 1.11 MB, including the stop names. The timetable format reuses stop sequences, travel times between stops and service calendars. An independent check compared the result with 306.6 million departures across the original GTFS feeds and found no discrepancies.
 
 **Water data for the whole world.** I use Python to combine OpenStreetMap water geometry with features such as reedbeds, locks, dams and portages. I split the work of building the world's water tiles across 20 jobs and package the results as PMTiles.
 
@@ -126,9 +126,9 @@ I also developed **MTB TrailMap**, a map style for the OpenStreetMap editor [JOS
 
 ## Where I'd like to take Polku
 
-I've probably cycled past hundreds of places I'd have loved to visit without ever knowing what was a few hundred metres down a side road. I'd like Polku to tell me about them while I'm still at the junction. Better yet, the next time I'm wondering where to go for a ride, why couldn't it plan one that takes in a few of those places and shows me how much extra time I'd need?
+I sometimes wonder how many interesting places I've cycled past dozens of times simply because I had no idea what was a few hundred metres down a side road. I'd like Polku to tell me about them while I'm still at the junction, preferably with some idea of how much longer it would take me to get home if I decided to go and have a look.
 
-I'd like to be able to use Polku for everything from discovering somewhere worth visiting and planning the trip to navigating, recording it and looking back at years of adventures afterwards. I'm also interested in what I can do with local maps, tides and currents, how much more I can get a phone to do offline and what I'd gain by building native mobile apps. The funny thing is that Polku can already do considerably more than I originally imagined and I still have a feeling I'm only getting started.
+Eventually I'd like to use Polku for everything from discovering somewhere worth visiting and planning the trip to navigating, recording it and looking back at years of adventures afterwards. I'm also interested in what I can do with local maps, tides and currents, how much more I can get a phone to do offline and what I'd gain by building native mobile apps. The funny thing is that Polku can already do considerably more than I originally imagined and I still have a feeling I'm only getting started.
 
 ---
 
