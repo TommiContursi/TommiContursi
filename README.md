@@ -76,9 +76,9 @@ I've spent a fairly ridiculous amount of time optimising what happens between mo
 
 **Rendering the map.** I use [MapLibre GL JS](https://maplibre.org/) and WebGL for the map and 3D terrain. One of my favourite optimisations is in the [reachability map][reach]. Polku works out the travel times and sends them to the GPU along with the road and trail geometry. As you drag the time slider, changing a single number in a WebGL shader is enough to light up every road and trail within reach.
 
-**168.5 million departures in 1.11 MB.** I'm quite pleased with how little data it takes to tell you when the next bus leaves. The [26 December 2026 build][transit] of Finland's bus and tram timetables fits 168.5 million scheduled departures from **67,495 stops** into 1.11 MB, including the stop names. The [timetable format][pack] reuses stop sequences, travel times between stops and service calendars. An [independent check][check] compared the result with 306.6 million departures across the original GTFS feeds and found no discrepancies.
+**168.5 million departures in 1.11 MB.** I'm quite pleased with how little data it takes to tell you when the next bus leaves. The 26 December 2026 build of Finland's bus and tram timetables fits 168.5 million scheduled departures from **67,495 stops** into 1.11 MB, including the stop names. The timetable format reuses stop sequences, travel times between stops and service calendars. An independent check compared the result with 306.6 million departures across the original GTFS feeds and found no discrepancies.
 
-**Water data for the whole world.** The [Python code that builds the water tiles][watercode] combines OpenStreetMap water geometry with features such as reedbeds, locks, dams and portages. The [worldwide build][world] divides the work between 20 jobs and packages the results as PMTiles.
+**Water data for the whole world.** I use Python to combine OpenStreetMap water geometry with features such as reedbeds, locks, dams and portages. I split the work of building the world's water tiles across 20 jobs and package the results as PMTiles.
 
 ### Testing and performance
 
@@ -114,9 +114,9 @@ Eventually I'd like to use Polku for everything from discovering places and plan
 
 ## OpenStreetMap, open data and open source
 
-- **[polku-osm-data](https://github.com/TommiContursi/polku-osm-data)** contains the tools I use to process and publish geographic data for Polku. You can have a look at the [country builds][builder], the [water tile tests][watertest] or the [GitHub Actions workflows][workflows].
-- **[MTB TrailMap JOSM Style](https://github.com/TommiContursi/MTB-TrailMap-JOSM-Style)** is a [MapCSS style][mapcss] I developed to make it easier to see trail difficulty, uphill grades, width, visibility, surface quality and missing information while editing OpenStreetMap.
-- **[Polkumap](https://github.com/TommiContursi/Polkumap)** contains the source for Polku's public website and guides in English and Finnish.
+I spend a fair amount of time getting map data from different parts of the world into a form I can use in [Polku](https://polkumap.com/). You can explore the [maps and data sources](https://polkumap.com/en/credits/) behind the project or take a look at the website and guides in [English](https://polkumap.com/en/) and [Finnish](https://polkumap.com/fi/).
+
+I also developed **MTB TrailMap**, a map style for the OpenStreetMap editor [JOSM](https://josm.openstreetmap.de/). When I'm mapping mountain bike trails, I like being able to see at a glance what's already been recorded about their technical difficulty, uphill grades, width, visibility and surface. Just as useful is being able to spot the trails where that information is still missing.
 
 There's something quite wonderful about being able to sit at home in Jyväskylä and look up the [depth of a lake in Ontario][ontario]. Somebody has gone to the trouble of surveying that lake, digitising the results and making them available for people like me to build things with. And somewhere in Espoo, somebody might be following a trail I added to OpenStreetMap back in 2010.
 
@@ -132,14 +132,5 @@ There's something quite wonderful about being able to sit at home in Jyväskylä
 [fuji]: https://polkumap.com/?sport=hike#11.4/35.365/138.735/-10/62
 [ontario]: https://polkumap.com/?sport=paddle&layers=depthContours#12.5/45.55/-78.715/20/52
 [trains]: https://polkumap.com/?sport=hike&layers=trains#11.6/60.44/5.62/25/56
-[water]: https://github.com/TommiContursi/Polkumap#paddling-water-routes-and-nautical-maps
-[weather]: https://github.com/TommiContursi/Polkumap#weather-forecasts-for-every-part-of-your-route
-[builder]: https://github.com/TommiContursi/polku-osm-data/blob/main/tools/osm_data/builder.py
-[watercode]: https://github.com/TommiContursi/polku-osm-data/blob/main/tools/osm_data/water.py
-[watertest]: https://github.com/TommiContursi/polku-osm-data/blob/main/tools/osm_data/test_water.py
-[world]: https://github.com/TommiContursi/polku-osm-data/blob/main/.github/workflows/water-world.yml
-[workflows]: https://github.com/TommiContursi/polku-osm-data/tree/main/.github/workflows
-[mapcss]: https://github.com/TommiContursi/MTB-TrailMap-JOSM-Style/blob/main/MTB-Trailmap-JOSM-map-style.mapcss
-[pack]: https://github.com/TommiContursi/polku-osm-data/blob/main/tools/osm_data/transit_pack.py
-[check]: https://github.com/TommiContursi/polku-osm-data/blob/main/tools/osm_data/transit_check.py
-[transit]: https://github.com/TommiContursi/polku-osm-data/pull/98
+[water]: https://polkumap.com/en/guides/paddling-route/
+[weather]: https://polkumap.com/en/guides/route-weather/
