@@ -4,25 +4,11 @@ I live in Jyväskylä, Finland, and work as Head of Digital Development and IT a
 
 I made my first computer games back in 1999 when I was twelve and got my first job as a graphic designer at fifteen. Since then, I've managed to make a career out of quite a few of the things I enjoyed doing as a kid.
 
-I studied audiovisual communication, information technology and industrial engineering before eventually finding my way into Information Systems Science at the University of Jyväskylä, where I completed my master's degree in economics and business administration in 2018.
+I studied audiovisual communication, information technology and industrial engineering before eventually finding my way into Information Systems Science at the University of Jyväskylä, where I completed my master's degree in economics and business administration in 2018. I worked as a freelance graphic designer and web developer alongside my studies and later took a full-time web development job. I built websites, web applications and online stores and helped develop an ERP system.
 
-While studying, I worked as a freelance graphic designer and web developer and later as a full-time web developer. I designed and developed websites, web applications and online stores for various businesses and helped develop an ERP system.
-
-I joined Nordic Business Forum in 2017 as a Design and Development Specialist and moved into my current position in 2020. I'm still very much involved in the actual design and development work. I develop new features and automate processes in Salesforce, develop our websites and online stores, integrate the various systems we use and look after information security. During our annual event in Helsinki, you'll also find me producing the live stream.
+I joined Nordic Business Forum in 2017 as a Design and Development Specialist and moved into my current position in 2020. I'm still very much involved in the actual design and development work. I build new features on top of Salesforce, develop our websites and online stores, automate business processes, integrate the various systems we use and look after information security. During our annual event in Helsinki, you'll also find me producing the live stream.
 
 Outside work, I'm into climbing, mountain biking, gravel and road cycling, paddling, trail running, maps and pretty much anything involving technology.
-
-## What I've been spending my evenings and weekends on lately
-
-Since October 2026 I've spent hundreds of hours developing Polku. It's probably been the best learning experience I've had in years. I doubt I'd ever have had much of a reason to study pathfinding algorithms for kayaking in my day job.
-
-Working with Claude Code and Codex has allowed me to take on a considerably more ambitious project than I'd have attempted on my own. In practice, I've ended up being the product owner, project manager, designer, technical lead and QA team for my own little software company.
-
-I've had to learn how to organise the work of several AI agents on the same codebase and make sure fixing one thing doesn't break five others. I've had an agent spend hours implementing something, testing it and documenting how well it works, only for me to open the application and realise within five seconds that it doesn't.
-
-One thing I learned quite quickly is that AI is very good at doing what you ask it to do. It's considerably worse at telling you that you're asking it to do the wrong thing. When you can build pretty much anything, deciding what's actually worth building becomes a far more interesting question. Who would use this and would they miss it if it wasn't there?
-
-For the first time in a very long time, I have a feeling that my technical capabilities are starting to catch up with my imagination. Which, considering the number of ideas I have for Polku, is probably rather unfortunate for my sleeping habits.
 
 ## [Polku](https://polkumap.com/) · One map for everything outdoors
 
@@ -33,7 +19,7 @@ For the first time in a very long time, I have a feeling that my technical capab
   </picture>
 </a>
 
-[**Open Polku**](https://polkumap.com/) · [Try the Alpine route][alps] · [All features](https://polkumap.com/en/features/) · [How routing works](https://polkumap.com/en/routing/) · [Suomeksi](https://polkumap.com/fi/)
+[**Open Polku**](https://polkumap.com/) · [Try the Alpine route][alps] · [All features](https://polkumap.com/en/features/) · [How routing works](https://polkumap.com/en/routing/) · [About the project](https://polkumap.com/en/about/) · [Suomeksi](https://polkumap.com/fi/)
 
 I've always been fascinated by maps. As a kid, I could spend hours studying them and drawing my own in a squared notebook. Admittedly, the places I drew had quite a bit more in common with Middle-earth than with Finland.
 
@@ -41,47 +27,70 @@ When I started contributing to [OpenStreetMap](https://www.openstreetmap.org/) i
 
 Back then I was trying to get all the trails I'd ridden onto a map. These days I'm building a map that can [find me the ones I haven't ridden yet][history].
 
-I originally wanted a better trail map for mountain biking. Polku now works worldwide and lets you combine cycling, hiking, running, paddling and swimming in a single trip. Each leg has its own routing, pace and weather forecast. The [route in the animation][alps] starts with a paddle across Lake Brienz, takes you up to Kleine Scheidegg by gravel bike and mountain bike and finishes on foot in Grindelwald.
+I started developing Polku in October 2026 because I wanted a better trail map and route planner for my own use. Hundreds of hours later, I find myself working on routing algorithms, processing geographic data from around the world, figuring out how high the waves might get on a lake and trying to get as much of this as possible to run on a phone. It's probably been the best learning experience I've had in years.
 
-### A few things I've built into Polku
+### How much of your next ride could be new to you?
 
-| [Three rides out of thousands][rides] | [Trails you haven't ridden yet][history] |
+One of my favourite things about Polku is what you can do with years' worth of activities sitting in Strava or Garmin. Once you've imported them, how familiar you are with a particular road or trail becomes part of the routing calculation itself. You can decide how far you're willing to go out of your way to find somewhere new. Your activity history stays on your device.
+
+I wanted to know how much difference that actually made, so I tested **60 routes of 4–12 km around Tampere** with a simulated history of 150 activities. Here's the share of unfamiliar roads and trails with and without **New to me**.
+
+| Activity | Usual routing | New to me | Extra distance |
+| --- | ---: | ---: | ---: |
+| Gravel cycling | 21% | **77%** | 1% |
+| Road cycling | 26% | **78%** | 7% |
+| Mountain biking | 21% | **82%** | 8% |
+| Hiking | 29% | **86%** | 9% |
+
+| [Three rides out of thousands][rides] | [Your own history on the map][history] |
 | --- | --- |
 | [![Three mountain bike routes above Finale Ligure in Italy](images/polku-finale-ligure.webp)][rides] | [![New trails in orange and familiar ones in blue at Koli, Finland](images/polku-koli-history.webp)][history] |
-| Give Polku two hours and a starting point. Your phone can compare thousands of loops and pick three distinct rides, favouring trails and avoiding repeated stretches. | Import your Strava or Garmin history and ask for a ride on unfamiliar trails. Each suggestion shows how much of it would be new to you. Your history stays on your device. |
+| Your phone can compare thousands of loops and suggest three distinct rides. Here are three above Finale Ligure in Italy. | At Koli in Finland, orange shows the new trails and blue the familiar ones. You can also see your previous times on a climb and use your own pace to estimate arrival times. |
 
-| [A routing engine for paddling][water] | [The weather along your route][weather] |
+I also tried asking for a 20 km mountain bike ride from 60 different starting points in Europe and the US. Changing how Polku generates and ranks loops doubled the median share of paths and tracks in the top three suggestions from **27% to 54%**. With some of the work moved to the background while you choose a starting point, the median search time dropped from **350 to 222 ms**.
+
+### Routing on water and forecasting conditions along the way
+
+I built a separate A* routing engine for paddling and swimming. At Finland's latitude it works with cells roughly five metres across. It weighs wind exposure, rocks, shallow water, rapids and fairway crossings. If you need to carry your kayak between two lakes, it can look for a way around buildings and other obstacles.
+
+| [Paddling to Suomenlinna, Helsinki][water] | [The weather on a trip to Viikinsaari, Tampere][weather] |
 | --- | --- |
 | [![A paddling route to Suomenlinna with charted depths and a fairway crossing](images/polku-suomenlinna-nautical.webp)](images/polku-suomenlinna-nautical.webp) | [![A trip to Viikinsaari with the forecast along the route](images/polku-viikinsaari-weather.webp)](images/polku-viikinsaari-weather.webp) |
-| Polku weighs wind exposure, shallows, rocks, rapids and fairway crossings. It can also find places to carry your kayak between two bodies of water. | Polku checks the forecast for when you'll reach each part of the route. If a headwind slows you down, it recalculates your arrival times and checks the forecasts again. |
+| On lakes, Polku estimates wave heights roughly every 100 metres along the route. It checks the wind forecast for when you'll be there and measures up to 50 km of open water upwind, accounting for shelter from islands and shorelines. | If a headwind slows you down, Polku recalculates your arrival times and checks the forecasts again. Change your departure time and you can see which stretches you'd cover in rain, in a headwind or after dark. |
+
+Polku works worldwide. The [trip through the Swiss Alps][alps] in the animation combines paddling, gravel cycling, mountain biking and hiking. Each leg has its own routing and pace, and the schedule includes breaks, changeovers and overnight stays.
+
+### What else can you work out from a map?
+
+| [How far can I get and still be home in two hours?][reach] | [Where could I see the stars tonight?][stars] |
+| --- | --- |
+| [![Reachable roads and trails around Jyväskylä](images/polku-reach.webp)][reach] | [![Cloud cover and light pollution on the same map](images/polku-stars.webp)][stars] |
+| The roads and trails you can reach light up as you move the slider. The calculation includes the climb back home. Tap any lit path to plan a trip there and back. | Combine light pollution data with the cloud forecast to find places where the sky should be both dark and clear at a given time. |
 
 | [National topographic maps and 3D terrain][fuji] | [Live trains and the journey home][trains] |
 | --- | --- |
 | [![Mount Fuji on Japan's national topographic map](images/polku-fuji.webp)][fuji] | [![A train to Bergen running eleven minutes late](images/polku-bergen.webp)][trains] |
 | That's Mount Fuji on Japan's national map. On the French-Swiss border you can see both countries' official maps side by side, draped over the terrain. | End a hike near a station in Finland or Norway and Polku can work out which direct train you could catch back, based on when you're likely to arrive on foot. |
 
-| [How far can I get and still be home in two hours?][reach] | [Where could I see the stars tonight?][stars] |
-| --- | --- |
-| [![Reachable roads and trails around Jyväskylä](images/polku-reach.webp)][reach] | [![Cloud cover and light pollution on the same map](images/polku-stars.webp)][stars] |
-| The roads and trails within reach light up as you move the slider. The calculation includes the climb back home. Tap any lit path to plan a trip there and back. | Combine light pollution data with the cloud forecast to find places where the sky should be both dark and clear at a given time. |
+[**Explore all features**](https://polkumap.com/en/features/) · [Map sources and credits](https://polkumap.com/en/credits/)
 
-[**Explore all features**](https://polkumap.com/en/features/) · [Map sources and credits](https://polkumap.com/en/credits/) · [More examples](https://github.com/TommiContursi/Polkumap#what-polku-does)
-
-### Under the hood
+### The engineering behind Polku
 
 I've spent a fairly ridiculous amount of time optimising what happens between moving my finger on the screen and seeing the route move with it.
 
-**Routing on land.** Polku runs [BRouter](https://brouter.de/) in the browser using WebAssembly. It prepares the local road and trail network in the background so it can use a faster search while you're dragging a point. In tests on my Samsung Galaxy S26 Ultra, the delay between moving a point and seeing the updated preview on a prepared map was **9–10 ms in Jyväskylä and 17 ms in Helsinki**. BRouter checks the final route when you let go. Download the [routing data](https://polkumap.com/en/routing/) and you can plan offline as well.
+**Routing on a phone.** Polku runs [BRouter](https://brouter.de/) in the browser using WebAssembly. It prepares the local road and trail network in the background so it can use a faster search while you're dragging a point. On my Samsung Galaxy S26 Ultra, once the network was ready, the delay between moving a point and seeing the updated preview was **9–10 ms in Jyväskylä and 17 ms in Helsinki**. BRouter checks the final route. You can also download the [routing data](https://polkumap.com/en/routing/) and plan offline.
 
-**Routing on water.** I built a separate A* router that searches a grid with cells about five metres across at Finland's latitude. The [Python code that builds the water tiles][watercode] combines OpenStreetMap water geometry with features such as reedbeds, locks, dams and portages. The [worldwide build][world] splits the work into 20 parts and packages the results as PMTiles.
+**Rendering the map.** I use [MapLibre GL JS](https://maplibre.org/) and WebGL for the map and 3D terrain. One of my favourite optimisations is in the [reachability map][reach]. Polku works out the travel times and sends them to the GPU along with the road and trail geometry. As you drag the time slider, changing a single number in a WebGL shader is enough to light up every road and trail within reach.
 
-**Rendering the map.** I use [MapLibre GL JS](https://maplibre.org/) and WebGL. One of my favourite optimisations is in the [reachability map][reach]. Polku works out the travel times for the roads and trails in the area and sends them to the GPU along with the geometry. As you drag the time slider, all I have to change is one number.
+**168.5 million departures in 1.11 MB.** I'm quite pleased with how little data it takes to tell you when the next bus leaves. The [26 December 2026 build][transit] of Finland's bus and tram timetables fits 168.5 million scheduled departures from **67,495 stops** into 1.11 MB, including the stop names. The [timetable format][pack] reuses stop sequences, travel times between stops and service calendars. An [independent check][check] compared the result with 306.6 million departures across the original GTFS feeds and found no discrepancies.
+
+**Water data for the whole world.** The [Python code that builds the water tiles][watercode] combines OpenStreetMap water geometry with features such as reedbeds, locks, dams and portages. The [worldwide build][world] divides the work between 20 jobs and packages the results as PMTiles.
 
 ### Testing and performance
 
 In December 2026, a full test run covered **over 4,200 Node.js tests and 468 browser checks**. I run the relevant checks on each pull request and test the changes together before release. Two features can work perfectly well in isolation and still manage to break each other.
 
-For the paddling router alone, I compared the optimised search with Dijkstra's algorithm on **117,000 randomly generated test maps**. The optimised search never returned a more expensive route than Dijkstra's algorithm did. I also timed both versions of my router across ten areas.
+For the paddling router alone, I compared the optimised search with Dijkstra's algorithm on **117,000 randomly generated test maps**. In all those tests, the optimised search never returned a route with a higher cost than Dijkstra's. I also benchmarked 7,359 paddling legs across ten areas.
 
 | What I measured | Before | After |
 | --- | ---: | ---: |
@@ -90,17 +99,22 @@ For the paddling router alone, I compared the optimised search with Dijkstra's a
 | Crosshair update on a 404 km route (chart only) | 87 ms | 3.7 ms |
 | Drawing the next hour of wind, rain, clouds and temperature | 38 ms | 13 ms |
 
-These are individual benchmarks from development. The paddling test used cached data. The profile test used Chrome at 390 × 844 with 4× CPU throttling, and the weather test ran at 1440 × 900 on an M1 Pro. The Mac was busy during both UI tests, so the timings are approximate.
+These are individual development benchmarks. The last two timings are approximate.
 
 <details>
-<summary>What changed, and how I checked the results</summary>
+<summary>How I measured this and what made the difference</summary>
+
+The paddling test used cached data. The profile test used Chrome at 390 × 844 with 4× CPU throttling, and the weather test ran at 1440 × 900 on an M1 Pro. The Mac was busy during both UI tests, so the timings are approximate.
 
 - **Paddling.** I replaced the binary heap with cost buckets and reduced the number of neighbouring cells the search had to consider. I then compared the routing costs again for all 1,095 legs where the distance changed by more than 20 metres or the carry by more than five. The largest increase in routing cost was 0.72%.
 - **Elevation profiles.** The test route from Helsinki through Tampere to Jyväskylä had 15,581 samples. Moving the crosshair used to redraw the entire profile. Giving the crosshair its own layer brought the page's total work per move, including the map, down from 106 to 27 ms.
 - **Weather.** Every time you moved forward an hour, the app rebuilt the map style to move the sun and encoded the weather as a PNG for MapLibre to decode again. Updating the lighting directly and reading the pixels from the canvas cut the number of frames taking over 34 ms from 69 to 5 in roughly 200 frames.
-- **One particularly obscure bug.** A trail could disappear from the reachability map if it curved onto the screen with both ends outside it. I checked the fix against 13,500 randomly chosen map views around Hammerfest in Norway.
 
 </details>
+
+One of the more obscure bugs I came across was a trail disappearing from the reachability map when it curved onto the screen while both ends were outside it. I checked the fix against **13,500 randomly chosen map views** around Hammerfest in Norway.
+
+Working with Claude Code and Codex has allowed me to take on a considerably more ambitious project than I'd have attempted on my own. In practice, I've ended up being the product owner, project manager, designer, technical lead and QA team for my own little software company. For the first time in a very long time, I have a feeling that my technical capabilities are starting to catch up with my imagination.
 
 ### Why it's free and where I'd like to take it
 
@@ -110,11 +124,11 @@ Eventually I'd like to use Polku for everything from discovering places and plan
 
 ## OpenStreetMap, open data and open source
 
-There's something quite wonderful about being able to sit at home in Jyväskylä and look up the [depth of a lake in Ontario][ontario]. Somebody has gone to the trouble of surveying that lake, digitising the results and making them available for people like me to build things with. And somewhere in Espoo, somebody might be following a trail I added to OpenStreetMap back in 2010.
-
 - **[polku-osm-data](https://github.com/TommiContursi/polku-osm-data)** contains the tools I use to process and publish geographic data for Polku. You can have a look at the [country builds][builder], the [water tile tests][watertest] or the [GitHub Actions workflows][workflows].
 - **[MTB TrailMap JOSM Style](https://github.com/TommiContursi/MTB-TrailMap-JOSM-Style)** is a [MapCSS style][mapcss] I developed to make it easier to see trail difficulty, uphill grades, width, visibility, surface quality and missing information while editing OpenStreetMap.
 - **[Polkumap](https://github.com/TommiContursi/Polkumap)** contains the source for Polku's public website and guides in English and Finnish.
+
+There's something quite wonderful about being able to sit at home in Jyväskylä and look up the [depth of a lake in Ontario][ontario]. Somebody has gone to the trouble of surveying that lake, digitising the results and making them available for people like me to build things with. And somewhere in Espoo, somebody might be following a trail I added to OpenStreetMap back in 2010.
 
 ---
 
@@ -136,3 +150,6 @@ There's something quite wonderful about being able to sit at home in Jyväskylä
 [world]: https://github.com/TommiContursi/polku-osm-data/blob/main/.github/workflows/water-world.yml
 [workflows]: https://github.com/TommiContursi/polku-osm-data/tree/main/.github/workflows
 [mapcss]: https://github.com/TommiContursi/MTB-TrailMap-JOSM-Style/blob/main/MTB-Trailmap-JOSM-map-style.mapcss
+[pack]: https://github.com/TommiContursi/polku-osm-data/blob/main/tools/osm_data/transit_pack.py
+[check]: https://github.com/TommiContursi/polku-osm-data/blob/main/tools/osm_data/transit_check.py
+[transit]: https://github.com/TommiContursi/polku-osm-data/pull/98
