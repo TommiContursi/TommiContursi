@@ -23,9 +23,9 @@ When I started contributing in 2010, entire neighbourhoods in Espoo were still m
 
 I started developing Polku in October 2026 because I wanted to plan my mountain bike rides, road rides, paddling trips and trail runs on the same map. I'd been using several excellent services for years and quite often had half of them open at the same time to plan a single trip. I also wanted to be able to plan [a trip like the one in the animation][alps], which involves paddling across a lake in Switzerland, riding up the valley on a gravel bike, switching to a mountain bike and continuing on foot.
 
-I'd like to build one of the best outdoor maps and route planners in the world. Given how much time I've spent figuring out how to combine different sports in a single trip, it might sound slightly odd that I'd be absolutely delighted if someone used Polku for years to plan their paddling trips and had no idea you could even plan a bike ride with it. If I only ever went mountain biking, the fact that Polku could get me across a lake in a kayak would be of very little consolation if another app consistently found me better trails.
+I'd like to build one of the best outdoor maps and route planners in the world. If I only ever went mountain biking, I doubt I'd be particularly impressed by how well Polku could plan a paddling trip. I'd choose whichever app found me the best trails. I'd love someone to choose Polku for precisely that reason, and someone else to spend years happily planning paddling trips with it without ever realising they could also use it to plan a bike ride.
 
-I have a slight problem with software development in that the bit I enjoy most usually starts around the time I could reasonably consider a feature finished. It didn't take me particularly long to get Polku to suggest three mountain bike rides of roughly the distance I had in mind. Would I actually want to ride any of them? Could I get it to suggest three rides I'd have a genuinely hard time choosing between? And could I get my phone to go through hundreds, sometimes thousands, of possibilities quickly enough for me to change my mind about what sort of ride I fancied and try again?
+I have a slight problem with software development. The part I enjoy most usually starts around the time I could reasonably consider a feature finished. It didn't take me particularly long to get Polku to suggest three mountain bike rides of roughly the distance I had in mind. Would I actually want to ride any of them? Could I get it to suggest three rides I'd have a hard time choosing between because I'd quite like to ride all of them? And how many alternatives could I get my phone to compare in a fraction of a second?
 
 ### How much of your next ride could be new to you?
 
@@ -126,9 +126,7 @@ There's something quite wonderful about being able to sit at home in Jyväskylä
 
 Eventually I'd like to use Polku for everything from discovering somewhere worth visiting and planning how to get there to navigating, recording the trip and looking back at years of adventures afterwards. What interests me most is what I could do with all that history the next time I open the map. I've probably cycled past hundreds of interesting places without ever realising there was something worth seeing a few hundred metres down a side road. I'd quite like Polku to tell me about them while I'm still at the junction.
 
-There's a great deal I'd still like to do with local maps in different parts of the world, tides and currents, winter sports and navigation. I'm also curious to see how much further I can take the calculations on an ordinary phone, particularly when there's no mobile coverage, and what I'd gain by building native mobile apps.
-
-What I find rather amusing is that Polku can already do considerably more than I originally imagined. Yet the more I learn about the technology, the data available and the things people would like to do with a map, the more convinced I become that I'm only getting started.
+There's a great deal I'd still like to do with local maps in different parts of the world, tides and currents, winter sports and navigation. I'm also curious to see how much more I can get an ordinary phone to do without a network connection and what I'd gain by building native mobile apps. What I find rather amusing is that Polku can already do considerably more than I originally imagined, yet the more I learn about the technology, the data available and the things people would like to do with a map, the more convinced I become that I'm only getting started.
 
 ---
 
