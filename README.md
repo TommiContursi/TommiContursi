@@ -23,9 +23,9 @@ When I started contributing in 2010, entire neighbourhoods in Espoo were still m
 
 I started developing Polku in October 2026 because I wanted to plan my mountain bike rides, road rides, paddling trips and trail runs on the same map. I'd been using several excellent services for years and quite often had half of them open at the same time to plan a single trip. I also wanted to be able to plan [a trip like the one in the animation][alps], which involves paddling across a lake in Switzerland, riding up the valley on a gravel bike, switching to a mountain bike and continuing on foot.
 
-I'd like Polku to be one of the best outdoor maps and route planners in the world. I've spent quite a bit of time thinking about what that would actually mean. I'd love someone to use Polku for years simply because it's the best mountain bike route planner they've come across. I'd be just as pleased if a paddler felt exactly the same way about planning a trip in a kayak and had no idea you could even plan a bike ride with it.
+I'd like to build one of the best outdoor maps and route planners in the world. Given how much time I've spent figuring out how to combine different sports in a single trip, it might sound slightly odd that I'd be absolutely delighted if someone used Polku for years to plan their paddling trips and had no idea you could even plan a bike ride with it. If I only ever went mountain biking, the fact that Polku could get me across a lake in a kayak would be of very little consolation if another app consistently found me better trails.
 
-I've probably spent more time on some of Polku's features since they first started working than I spent building them in the first place. Getting a route planner to suggest three mountain bike rides of roughly the right length is fairly straightforward. Getting it to suggest three rides I'd have a hard time choosing between is a considerably more interesting problem. And then there's the small matter of getting my phone to do it all in a fraction of a second.
+I have a slight problem with software development in that the bit I enjoy most usually starts around the time I could reasonably consider a feature finished. It didn't take me particularly long to get Polku to suggest three mountain bike rides of roughly the distance I had in mind. Would I actually want to ride any of them? Could I get it to suggest three rides I'd have a genuinely hard time choosing between? And could I get my phone to go through hundreds, sometimes thousands, of possibilities quickly enough for me to change my mind about what sort of ride I fancied and try again?
 
 ### How much of your next ride could be new to you?
 
@@ -106,11 +106,13 @@ The paddling test used cached data. The profile test used Chrome at 390 × 844 w
 
 Working with Claude Code and Codex has allowed me to take on a considerably more ambitious project than I'd have attempted on my own. Hundreds of hours later, I find myself developing routing algorithms, processing geographic data from around the world and trying to get as much of it as possible to run on a phone. It's probably been the best learning experience I've had in years. For the first time in a very long time, I have a feeling that my technical capabilities are starting to catch up with my imagination.
 
-### Why it's free and where I'd like to take it
+### Why I'm building Polku and why it's free
 
-I've happily paid for several outdoor apps over the years, but I don't particularly like the idea that your ability to take a decent map with you on a hike somewhere without mobile coverage should depend on whether you can afford a subscription. I cover the running costs myself. Polku is free, including offline maps and route planning, and you don't need an account.
+When I started adding trails to OpenStreetMap, I was mostly interested in having a decent map of the places where I rode my bike. What I particularly liked was that once I'd gone to the trouble of mapping a trail, anyone else could use it too. I feel much the same way about Polku. Between the work of volunteers, researchers and public institutions around the world, there's an extraordinary amount of information available to anyone who has the time and inclination to do something with it. I like the idea that the work I put into making sense of it can be useful to someone else as well.
 
-Eventually I'd like to use Polku for everything from discovering places and planning trips to navigating, recording my activities and looking back at where I've been. I'm particularly curious about the places I've cycled past dozens of times without ever realising there was something worth seeing a few hundred metres down a side road. I'd quite like Polku to tell me about those while I'm still at the junction.
+I've happily paid for several outdoor apps over the years. Even so, I find it quite absurd that your ability to take a decent topographic map with you on a hike somewhere without mobile coverage might depend on whether you can afford a monthly subscription. I develop Polku in my spare time and pay for the servers, domain names and other running costs myself. The essentials, including offline maps and route planning, will remain free and available without an account.
+
+One of the things I find particularly interesting as a designer is that I'd quite happily spend an entire evening planning a ride, right down to checking which stretches of a gravel route are actually on tarmac, where I could refill my water bottles and how much of the ride I'd be doing in the dark. On other days I'd quite like to be out the door in a couple of minutes. The challenge is to make the same map work equally well for someone planning their first walk in a national park and someone working out the details of a two-week expedition.
 
 ## OpenStreetMap, open data and open source
 
@@ -119,6 +121,14 @@ I spend a fair amount of time getting map data from different parts of the world
 I also developed **MTB TrailMap**, a map style for the OpenStreetMap editor [JOSM](https://josm.openstreetmap.de/). When I'm mapping mountain bike trails, I like being able to see at a glance what's already been recorded about their technical difficulty, uphill grades, width, visibility and surface. Just as useful is being able to spot the trails where that information is still missing.
 
 There's something quite wonderful about being able to sit at home in Jyväskylä and look up the [depth of a lake in Ontario][ontario]. Somebody has gone to the trouble of surveying that lake, digitising the results and making them available for people like me to build things with. And somewhere in Espoo, somebody might be following a trail I added to OpenStreetMap back in 2010.
+
+## Where I'd like to take Polku
+
+Eventually I'd like to use Polku for everything from discovering somewhere worth visiting and planning how to get there to navigating, recording the trip and looking back at years of adventures afterwards. What interests me most is what I could do with all that history the next time I open the map. I've probably cycled past hundreds of interesting places without ever realising there was something worth seeing a few hundred metres down a side road. I'd quite like Polku to tell me about them while I'm still at the junction.
+
+There's a great deal I'd still like to do with local maps in different parts of the world, tides and currents, winter sports and navigation. I'm also curious to see how much further I can take the calculations on an ordinary phone, particularly when there's no mobile coverage, and what I'd gain by building native mobile apps.
+
+What I find rather amusing is that Polku can already do considerably more than I originally imagined. Yet the more I learn about the technology, the data available and the things people would like to do with a map, the more convinced I become that I'm only getting started.
 
 ---
 
