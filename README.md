@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Tommi Contursi
 
-I live in Jyväskylä, Finland, and work as Head of Digital Development and IT at [Nordic Business Forum](https://www.nbforum.com/). Outside work, I'm into climbing, mountain biking, gravel and road cycling, paddling, trail running, maps and pretty much anything involving technology. In my spare time I develop [Polku](https://polkumap.com/), a free outdoor map and route planner that works worldwide.
-
 I made my first computer games in 1999 when I was twelve and got my first job as a graphic designer at fifteen. Looking back, I've somehow managed to make a career out of several of the things I enjoyed doing as a kid. I studied audiovisual communication, information technology and industrial engineering before eventually finding my way to Information Systems Science at the University of Jyväskylä, where I completed my master's degree in economics and business administration in 2018. Alongside my studies I worked as a freelance graphic designer and web developer and later took a full-time job building websites, web applications and online stores. I also helped develop an ERP system.
 
-I joined Nordic Business Forum in 2017 as a Design and Development Specialist and moved into my current position in 2020. I'm still very much involved in the actual design and development work. I build new features on top of Salesforce, develop our websites and online stores, automate business processes, integrate the various systems we use and look after information security. During our annual event in Helsinki, you'll also find me producing the live stream.
+I joined [Nordic Business Forum](https://www.nbforum.com/) in 2017 as a Design and Development Specialist and have been Head of Digital Development and IT since 2020. I'm still very much involved in the actual design and development work. I build new features on top of Salesforce, develop our websites and online stores, automate business processes, integrate the various systems we use and look after information security. During our annual event in Helsinki, you'll also find me producing the live stream.
+
+I live in Jyväskylä, Finland. Outside work, I'm into climbing, mountain biking, gravel and road cycling, paddling, trail running, maps and pretty much anything involving technology. In my spare time I develop [Polku](https://polkumap.com/), a free outdoor map and route planner that works worldwide.
 
 ## [Polku](https://polkumap.com/) · One map for everything outdoors
 
