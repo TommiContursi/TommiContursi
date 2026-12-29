@@ -37,9 +37,9 @@ What I particularly enjoyed working on was how to account for the shelter provid
 
 The paddling and swimming router runs in the browser and uses A* on a grid with cells about five metres across at Finland's latitude. I'd go a lot further out of my way to avoid an exposed crossing on a paddleboard than I would in a sea kayak, so the cost of crossing the same cells depends on what I'm paddling. The search can even continue over land and follow a path around the houses if I need to carry my kayak between two lakes.
 
-| [Paddling to Suomenlinna, Helsinki][water] | [The weather on a trip to Viikinsaari, Tampere][weather] |
+| [Paddling to Suomenlinna, Helsinki][water] | [Waves and rain over the Gulf of Bothnia][weather] |
 | --- | --- |
-| [![A paddling route to Suomenlinna with charted depths and a fairway crossing](images/polku-suomenlinna-nautical.webp)](images/polku-suomenlinna-nautical.webp) | [![A trip to Viikinsaari with the forecast along the route](images/polku-viikinsaari-weather.webp)](images/polku-viikinsaari-weather.webp) |
+| [![A paddling route to Suomenlinna with charted depths and a fairway crossing](images/polku-suomenlinna-nautical.webp)](images/polku-suomenlinna-nautical.webp) | [![Polku's weather map showing wave patterns in the Gulf of Bothnia and the rain forecast over Finland](images/polku-bothnia-weather.webp)](images/polku-bothnia-weather.webp) |
 | On lakes, Polku estimates wave heights roughly every 100 metres along the route, looking up to 50 km upwind. On the open sea in Europe it uses marine forecasts that also account for swell. | When a headwind slows me down, Polku recalculates my arrival times and looks up the forecast again for the rest of the trip. |
 
 ### Generating mountain bike routes on a phone
