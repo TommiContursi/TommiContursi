@@ -21,7 +21,7 @@ As a kid I could spend hours studying maps. I also used to draw my own in a squa
 
 I started developing Polku in October 2026. Over the years I've used quite a few excellent services to plan my mountain bike rides, road rides, paddling trips and trail runs. Quite often I've needed several of them to plan a single trip, particularly if I wanted to do [something like the trip in the animation][alps]. I'd like to be able to plan the whole thing on the same map, right down to which side of an island I'd prefer to paddle past and which of the trails coming down a mountain I'd actually enjoy riding.
 
-I'd like to build one of the best outdoor maps and route planners in the world. Given the length of the [feature list](https://polkumap.com/en/features/), I can appreciate that it might look as though I'm trying to get there by adding as many features as I possibly can. I have a fairly simple way of looking at it myself. If the only thing you ever used Polku for was planning sea kayaking trips, how would it compare with the best service developed specifically for that purpose? I'd like to be able to ask the same question about each of the sports in Polku and be quite happy with the answer.
+I'd like to build one of the best outdoor maps and route planners in the world. I've used some excellent services developed specifically for one sport, and I'd like Polku to compare favourably with the best of them in each of the sports it supports. I suspect I've managed to make this a fairly time-consuming hobby for myself. I could quite happily spend the next few years working on the paddling route planner alone.
 
 ### Building a routing engine for paddling and swimming
 
@@ -29,12 +29,11 @@ One of the things I'm particularly pleased with is that I've managed to build a 
 
 I might quite happily paddle past an island on one side in the morning and prefer to go round the other side on my way back in the afternoon. Even at exactly the same wind speed, a change in direction can mean that the wind has had twenty kilometres of open water to build up waves instead of a few hundred metres. On lakes, Polku works out that distance at intervals along the route, taking the surrounding islands and shoreline into account. To do that I need the wind forecast for the time I expect to get there, which in turn depends partly on how much the wind slows me down.
 
-I ended up building a separate A* routing engine that runs in the browser. At Finland's latitude it works with cells roughly five metres across. The cost of crossing a stretch of exposed water depends on whether I'm in a sea kayak, in a canoe, on a paddleboard or swimming. Where the data is available, the search also takes shallow water, rocks, fairways and rapids into account. If I need to carry a kayak between two lakes, the same search can take me along a path and around the houses in between.
+I ended up building a separate A* routing engine that runs in the browser. At Finland's latitude it works with cells roughly five metres across. How much weight the search gives to the waves on an exposed crossing depends on whether I'm in a sea kayak, in a canoe, on a paddleboard or swimming. Depending on the conditions, Polku may suggest a longer route in the shelter of the islands for a paddleboard and a more direct route for a sea kayak. If I need to carry a kayak between two lakes, the same search can take me along a path and around the houses in between.
 
 | [Paddling to Suomenlinna, Helsinki][water] | [The weather on a trip to Viikinsaari, Tampere][weather] |
 | --- | --- |
 | [![A paddling route to Suomenlinna with charted depths and a fairway crossing](images/polku-suomenlinna-nautical.webp)](images/polku-suomenlinna-nautical.webp) | [![A trip to Viikinsaari with the forecast along the route](images/polku-viikinsaari-weather.webp)](images/polku-viikinsaari-weather.webp) |
-
 | On lakes, Polku samples the route roughly every 100 metres and looks up to 50 km upwind for open water. On the open sea in Europe it uses marine forecasts that also account for swell. | A headwind can change both your arrival time and the forecast for the rest of the trip. Polku recalculates the times and looks up the weather again. |
 
 ### Generating mountain bike routes on a phone
@@ -43,10 +42,9 @@ Getting Polku to suggest three mountain bike rides of roughly 20 km took surpris
 
 Polku can evaluate hundreds, sometimes thousands, of possibilities on the phone. Changing how it generates and ranks them brought the share of paths and tracks up to **54%** in the same test. I also moved some of the work into the background while you're choosing a starting point, which brought the median search time down from **350 to 222 ms**.
 
-| [Three rides out of thousands][rides] | [Your own history on the map][history] |
+| [Comparing mountain bike routes][rides] | [Your own history on the map][history] |
 | --- | --- |
 | [![Three mountain bike routes above Finale Ligure in Italy](images/polku-finale-ligure.webp)][rides] | [![New trails in orange and familiar ones in blue at Koli, Finland](images/polku-koli-history.webp)][history] |
-
 | The three routes Polku picked for a mountain bike ride above Finale Ligure in Italy. You can compare the elevation profiles and drag individual sections onto other trails. | An example with a simulated activity history at Koli, Finland. Orange marks the sections that would be new to the rider and blue the ones already ridden. |
 
 ### Using Strava and Garmin history in the routing calculation
@@ -64,7 +62,7 @@ You can import your Strava or Garmin history, choose how much of a detour you're
 
 ### Combining maps, timetables and forecasts
 
-From Jyväskylä I can look up the [depth of a lake in Ontario][ontario], check which hiking trails are closed in Switzerland or follow a train on its way to Bergen. What makes the train timetable interesting to me as a developer is that the time I'd like to catch a train depends on the route I'm still in the process of planning. If I add another climb to a hike I'm planning in Norway, I'd quite like to know whether I've just added half an hour to my day or missed the last train home.
+From Jyväskylä I can look up the [depth of a lake in Ontario][ontario], check which hiking trails are closed in Switzerland or follow a train on its way to Bergen. If I add half an hour to a hike in Norway and miss a train as a result, I may well have added several hours to my day. Since Polku already estimates when I'll reach each point along the route, I can use that estimate to look up the first direct train back towards my starting point.
 
 | [Travel times for a return trip][reach] | [Light pollution and cloud forecasts][stars] |
 | --- | --- |
@@ -136,9 +134,11 @@ I'd like to contribute more of this work back to the wider mapping community. In
 
 ## Where I'd like to take Polku
 
-One of the things I'd be particularly interested in finding out is how accurately I could estimate the duration of a mountain bike ride somewhere I've never been. Polku can already recognise a climb I've ridden several times and show me how long it usually takes me, even when it's part of a new route. What I'd like to know is how well that translates to climbs I've never ridden. How accurately could I plan a week of riding in the Alps if I took the gradient, surface, technical difficulty and weather on my rides at home into account? With paddling I'd like to go a step further and see how a change in departure time would affect the choice of route in areas with strong tidal currents.
+Polku can already recognise a climb I've ridden several times and show me how long it usually takes me, even when it's part of a new route. What I'd find considerably more interesting is how accurately I could estimate the duration of a ride somewhere I've never been. If I took the gradient, surface, technical difficulty and weather on my rides around Jyväskylä into account, how useful would those years of riding be to me when planning a week in the Alps?
 
-My ambition is to be able to use Polku for everything from discovering a place I'd like to visit to planning the trip, navigating, recording it and looking back at it years later. Quite a bit of that already works. I'd like to develop native mobile apps, make more of the national datasets available offline, add support for more languages and winter sports and improve the integration with Garmin, Strava and other services.
+With paddling I'd like to see how much difference tides and currents would make to the route itself. If I left an hour later, I might have a more favourable current through one strait and be paddling against it by the time I reached the next one. I'd like to be able to compare several combinations of departure times and routes and see which I'd choose for a particular day.
+
+In the longer run I'd like to use Polku for everything from discovering a place I'd like to visit to planning the trip, navigating, recording it and looking back at it years later. Quite a bit of that already works. I'd like to develop native mobile apps, make more of the national datasets available offline, add support for more languages and winter sports and improve the integration with Garmin, Strava and other services.
 
 As a graphic designer I suspect one of the more interesting challenges will be deciding how much of all this anyone needs to see at any one time. I can quite happily spend an entire evening going through individual trails and planning a trip. On other days I just want to go for an hour's walk and the last thing I want to do is figure out all the settings I've spent my evenings adding to Polku. There's still a lot to build, which is exactly what makes this project so much fun.
 
